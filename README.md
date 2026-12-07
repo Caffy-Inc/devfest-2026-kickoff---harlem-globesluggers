@@ -3,14 +3,14 @@
 </p>
 
 <p align="center">
-  <a href="https://bloxxyis.github.io/devfest-2026-kickoff---harlem-globesluggers/"><b>Live demo</b></a> ·
+  <a href="https://caffy-inc.github.io/devfest-2026-kickoff---harlem-globesluggers/"><b>Live demo</b></a> ·
   <a href="#features">Features</a> ·
   <a href="#getting-started">Getting started</a> ·
   <a href="#team">Team</a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/bloxxyis/devfest-2026-kickoff---harlem-globesluggers/actions/workflows/deploy-pages.yml"><img src="https://github.com/bloxxyis/devfest-2026-kickoff---harlem-globesluggers/actions/workflows/deploy-pages.yml/badge.svg" alt="Deploy status"></a>
+  <a href="https://github.com/Caffy-Inc/devfest-2026-kickoff---harlem-globesluggers/actions/workflows/deploy-pages.yml"><img src="https://github.com/Caffy-Inc/devfest-2026-kickoff---harlem-globesluggers/actions/workflows/deploy-pages.yml/badge.svg" alt="Deploy status"></a>
   <img src="https://img.shields.io/badge/Expo-SDK%2058-000020?logo=expo&logoColor=white" alt="Expo SDK 58">
   <img src="https://img.shields.io/badge/React%20Native-0.88-61dafb?logo=react&logoColor=black" alt="React Native 0.88">
   <img src="https://img.shields.io/badge/TypeScript-6-3178c6?logo=typescript&logoColor=white" alt="TypeScript">
@@ -68,7 +68,7 @@ Built by **Harlem Globesluggers** at the DevFest 2026 kickoff hackathon.
 You'll need [Node.js](https://nodejs.org) 22 or newer.
 
 ```bash
-git clone https://github.com/bloxxyis/devfest-2026-kickoff---harlem-globesluggers.git
+git clone https://github.com/Caffy-Inc/devfest-2026-kickoff---harlem-globesluggers.git
 cd devfest-2026-kickoff---harlem-globesluggers/athleet
 npm install
 npx expo start
